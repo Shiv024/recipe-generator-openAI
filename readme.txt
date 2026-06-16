@@ -22,3 +22,5 @@ You'll be prompted to enter the number of recipes, your ingredients, and any die
 ## Notes
 
 This project uses the `gpt-4o-2024-08-06` model. You can change the `model` variable in `openAI.py` to use a different one if needed.
+
+** created through microsoft's generative AI for beginners walkthrough **
