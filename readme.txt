@@ -11,3 +11,14 @@ A simple Python script that uses OpenAI's GPT-4o model to generate recipes based
 ## Setup
 
 ### 1. Install dependencies
+
+You'll be prompted to enter the number of recipes, your ingredients, and any dietary filter. The script will then print the recipes followed by a shopping list.
+
+## Requirements
+
+- Python 3.8+
+- An OpenAI API key with available usage/credits
+
+## Notes
+
+This project uses the `gpt-4o-2024-08-06` model. You can change the `model` variable in `openAI.py` to use a different one if needed.
